@@ -51,7 +51,9 @@ const Nav = () => {
               />
             </div>
             <ul className="flex flex-col lg:flex-row gap-12 mr-4 [&>*]:capitalize [&>*]:font-semibold [&>*]:text-center [&>*]:cursor-pointer">
-              <li>marketplace</li>
+              <li>
+                <Link href={'/market-place'}>marketplace</Link>
+              </li>
               <li>rankings</li>
               <li onClick={connectWallet}>
                 <Link href={'/connect-wallet'}>connect a wallet</Link>
