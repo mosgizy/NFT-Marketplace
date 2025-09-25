@@ -2,18 +2,18 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { useState } from 'react';
 
 const Nav = () => {
   const [toggleMenu, setToggleMenu] = useState(false);
+  const path = usePathname();
 
-  const signUp = () => {
-    setToggleMenu(false);
-  };
-
-  const connectWallet = () => {
-    setToggleMenu(false);
-  };
+  const navLinks = [
+    { name: 'marketplace', path: '/market-place' },
+    { name: 'rankings', path: '/rankings' },
+    { name: 'connect a wallet', path: '/connect-wallet' },
+  ];
 
   return (
     <nav className="flex justify-between items-center wrapper">
@@ -53,17 +53,24 @@ const Nav = () => {
               />
             </div>
             <ul className="flex flex-col lg:flex-row gap-12 mr-4 [&>*]:capitalize [&>*]:font-semibold [&>*]:text-center [&>*]:cursor-pointer">
-              <li>
-                <Link href={'/market-place'}>marketplace</Link>
-              </li>
-              <li>
-                <Link href={'/rankings'}>rankings</Link>
-              </li>
-              <li onClick={connectWallet}>
-                <Link href={'/connect-wallet'}>connect a wallet</Link>
-              </li>
+              {navLinks.map((link) => {
+                const isActive = path === link.path;
+                return (
+                  <li
+                    key={link.name}
+                    onClick={() => setToggleMenu(false)}
+                    className={`${isActive ? 'text-secondary' : ''}`}
+                  >
+                    <Link href={link.path}>{link.name}</Link>
+                  </li>
+                );
+              })}
             </ul>
-            <Link href={'/sign-up'} onClick={signUp} className="primary-btn w-full lg:w-max">
+            <Link
+              href={'/sign-up'}
+              onClick={() => setToggleMenu(false)}
+              className="primary-btn w-full lg:w-max"
+            >
               <Image src={'/icons/profile.png'} alt="profile" height={20} width={20} />
               <span>sign up</span>
             </Link>
