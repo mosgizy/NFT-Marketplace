@@ -1,8 +1,12 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 const Creator = () => {
   return (
-    <div className="bg-primary-100 rounded-btn px-5 lg:px-7 py-6 flex lg:flex-col gap-4">
+    <Link
+      href={'/artist'}
+      className="bg-primary-100 rounded-btn px-5 lg:px-7 py-6 flex lg:flex-col gap-4"
+    >
       <div className="relative lg:flex justify-center">
         <span className="absolute -top-2 -left-2 w-[30px] h-[30px] rounded-full bg-primary grid place-items-center text-primary-200">
           1
@@ -22,7 +26,7 @@ const Creator = () => {
           <span className="font-space-mono pl-2">34.53 ETH</span>
         </div>
       </div>
-    </div>
+    </Link>
   );
 };
 

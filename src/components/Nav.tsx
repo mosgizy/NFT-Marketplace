@@ -17,15 +17,17 @@ const Nav = () => {
 
   return (
     <nav className="flex justify-between items-center wrapper">
-      <Image
-        src={'/icons/logo.png'}
-        aria-label="logo"
-        alt="Logo"
-        width={243}
-        height={32}
-        priority
-        className="w-[182px] h-6 lg:w-auto lg:h-auto"
-      />
+      <Link href={'/'}>
+        <Image
+          src={'/icons/logo.png'}
+          aria-label="logo"
+          alt="Logo"
+          width={243}
+          height={32}
+          priority
+          className="w-[182px] h-6 lg:w-auto lg:h-auto"
+        />
+      </Link>
       <div>
         <Image
           src={'/icons/hamburger.png'}

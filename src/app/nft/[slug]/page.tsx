@@ -13,7 +13,7 @@ const NFT = async ({ params }: { params: Promise<{ slug: string }> }) => {
           alt="nft cover"
           height={1440}
           width={560}
-          className="w-full hidden lg:block"
+          className="w-full hidden lg:block h-[700px] object-cover"
         />
         <Image
           src={'/images/nft-cover-tablet.png'}
