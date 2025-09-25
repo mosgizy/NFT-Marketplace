@@ -4,7 +4,7 @@ import { useRef } from 'react';
 import { motion, useMotionTemplate, useMotionValue, useSpring } from 'motion/react';
 import Image from 'next/image';
 
-const ROTATION_RANGE = 62.5;
+const ROTATION_RANGE = 32.5;
 const HALF_ROTATION_RANGE = ROTATION_RANGE / 2;
 
 const NFTCard = () => {
