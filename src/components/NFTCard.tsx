@@ -8,7 +8,7 @@ const ROTATION_RANGE = 62.5;
 const HALF_ROTATION_RANGE = ROTATION_RANGE / 2;
 
 const NFTCard = () => {
-  const ref = useRef(null);
+  const ref = useRef<HTMLDivElement | null>(null);
 
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -18,7 +18,7 @@ const NFTCard = () => {
 
   const transform = useMotionTemplate`rotateX(${xSpring}deg) rotateY(${ySpring}deg)`;
 
-  const handleMouseMove = (e) => {
+  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
     if (!ref.current) return [0, 0];
 
     const rect = ref.current.getBoundingClientRect();
