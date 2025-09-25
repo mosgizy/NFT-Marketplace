@@ -10,6 +10,7 @@ const ConnectWallet = () => {
             alt="sign Up"
             height={691}
             width={610}
+            priority
             className="w-full md:w-auto h-[232px] md:h-full lg:h-[691px] object-cover"
           />
         </div>
