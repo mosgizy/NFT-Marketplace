@@ -54,7 +54,9 @@ const Nav = () => {
               <li>
                 <Link href={'/market-place'}>marketplace</Link>
               </li>
-              <li>rankings</li>
+              <li>
+                <Link href={'/rankings'}>rankings</Link>
+              </li>
               <li onClick={connectWallet}>
                 <Link href={'/connect-wallet'}>connect a wallet</Link>
               </li>
