@@ -3,15 +3,15 @@ import Image from 'next/image';
 const Newsletter = () => {
   return (
     <section className="content-wrapper wrapper">
-      <div className="md:bg-primary-100 rounded-btn md:px-6 md:py-7 lg:px-8 lg:py-9 md:flex items-center justify-between gap-10 lg:gap-14">
+      <div className="md:bg-primary-100 rounded-btn md:px-6 md:py-7 lg:px-12 lg:pr-18 lg:py-9 md:grid grid-cols-2 items-center gap-10 lg:gap-14">
         <Image
           src={'/images/astronaut.png'}
           alt="rocket"
-          width={425}
+          width={525}
           height={310}
-          className="w-full"
+          className="w-full lg:h-[500px] object-contain"
         />
-        <div>
+        <div className="md:justify-self-end">
           <h2 className="font-semibold text-2.5xl lg:text-4.5xl mb-2 mt-10 md:mt-0">
             Join our weekly digest
           </h2>

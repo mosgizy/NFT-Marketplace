@@ -57,7 +57,7 @@
   }
 
   .content-wrapper {
-    @apply max-w-screen-xl mx-auto py-12 md:py-18;
+    @apply max-w-screen-xl xl:max-w-screen-2xl mx-auto py-12 md:py-18;
   }
 
   .carousel-container > ul {
