@@ -8,6 +8,7 @@ const NFTCard = () => {
         alt="nft"
         width={510}
         height={401}
+        priority
         className="w-full lg:w-[510px] lg:h-[401px] object-cover"
       />
       <div className="px-5 py-7">
