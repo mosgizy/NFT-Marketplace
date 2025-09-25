@@ -8,6 +8,7 @@ const Header = () => {
         alt="cover"
         height={1280}
         width={1520}
+        priority
         className="h-[250px] w-full object-cover"
       />
       <div className="relative wrapper content-wrapper">

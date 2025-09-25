@@ -13,6 +13,7 @@ const NFT = async ({ params }: { params: Promise<{ slug: string }> }) => {
           alt="nft cover"
           height={1440}
           width={560}
+          priority
           className="w-full hidden lg:block h-[700px] object-cover"
         />
         <Image
@@ -20,6 +21,7 @@ const NFT = async ({ params }: { params: Promise<{ slug: string }> }) => {
           alt="nft cover"
           height={1050}
           width={480}
+          priority
           className="w-full hidden md:block lg:hidden"
         />
         <Image
@@ -27,6 +29,7 @@ const NFT = async ({ params }: { params: Promise<{ slug: string }> }) => {
           alt="nft cover"
           height={600}
           width={320}
+          priority
           className="w-full md:hidden lg:hidden"
         />
       </header>
