@@ -1,4 +1,7 @@
+'use client';
+
 import Image from 'next/image';
+import { motion } from 'motion/react';
 
 const ConnectWallet = () => {
   return (
@@ -14,7 +17,12 @@ const ConnectWallet = () => {
             className="w-full md:w-auto h-[232px] md:h-full lg:h-[691px] object-cover"
           />
         </div>
-        <div className="wrapper content-wrapper lg:px-6">
+        <motion.div
+          initial={{ transform: 'translateX(110%)' }}
+          animate={{ transform: 'translateX(0px)' }}
+          transition={{ type: 'spring' }}
+          className="wrapper content-wrapper lg:px-6"
+        >
           <div>
             <h1 className="font-bold text-4.5xl lg:text-[51px]">Connect wallet</h1>
             <p className="lg:text-1.8xl lg:max-w-[50ch]">
@@ -35,7 +43,7 @@ const ConnectWallet = () => {
               <span>Coinbase</span>
             </div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

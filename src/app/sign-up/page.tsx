@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import React, { FormEvent } from 'react';
+import { motion } from 'motion/react';
 
 const SignUp = () => {
   const router = useRouter();
@@ -24,7 +25,12 @@ const SignUp = () => {
             className="w-full md:w-auto h-[232px] md:h-full lg:h-[691px] object-cover"
           />
         </div>
-        <div className="wrapper content-wrapper lg:px-6">
+        <motion.div
+          initial={{ transform: 'translateX(110%)' }}
+          animate={{ transform: 'translateX(0px)' }}
+          transition={{ type: 'spring' }}
+          className="wrapper content-wrapper lg:px-6"
+        >
           <div>
             <h1 className="font-bold text-4.5xl lg:text-[51px]">Create account</h1>
             <p className="lg:text-1.8xl lg:max-w-[50ch]">
@@ -58,7 +64,7 @@ const SignUp = () => {
             </label>
             <button className="primary-btn rounded-full mt-4 text-white">Create account</button>
           </form>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

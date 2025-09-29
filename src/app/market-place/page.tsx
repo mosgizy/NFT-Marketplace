@@ -3,6 +3,7 @@
 import DiscoverCard from '@/components/home/DiscoverCard';
 import Image from 'next/image';
 import { useState } from 'react';
+import { motion } from 'motion/react';
 
 const MarketPlace = () => {
   const [selected, setSelected] = useState<string>('NFTs');
@@ -20,12 +21,18 @@ const MarketPlace = () => {
     <section>
       <header className="border-b border-primary-100">
         <div className="content-wrapper wrapper">
-          <h2 className="text-2.5xl md:text-4.5xl lg:text-5.5xl font-semibold">
-            Browse Marketplace
-          </h2>
-          <p className="lg:text-1.8xl mt-1">
-            Browse through more than 50k NFTs on the NFT Marketplace.
-          </p>
+          <motion.div
+            initial={{ transform: 'translateX(-110%)' }}
+            animate={{ transform: 'translateX(0px)' }}
+            transition={{ type: 'spring' }}
+          >
+            <h2 className="text-2.5xl md:text-4.5xl lg:text-5.5xl font-semibold">
+              Browse Marketplace
+            </h2>
+            <p className="lg:text-1.8xl mt-1">
+              Browse through more than 50k NFTs on the NFT Marketplace.
+            </p>
+          </motion.div>
           <label
             htmlFor="search"
             className="flex items-center gap-3 rounded-btn px-5 py-4 mt-7 w-full border border-primary-100"

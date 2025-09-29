@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import { useState } from 'react';
+import { motion } from 'motion/react';
 
 const Rangings = () => {
   const [selected, setSelected] = useState<string>('today');
@@ -20,12 +21,17 @@ const Rangings = () => {
   return (
     <section>
       <header className="border-b border-primary-100">
-        <div className="content-wrapper wrapper">
+        <motion.div
+          initial={{ transform: 'translateX(-110%)' }}
+          animate={{ transform: 'translateX(0px)' }}
+          transition={{ type: 'spring' }}
+          className="content-wrapper wrapper"
+        >
           <h2 className="text-2.5xl md:text-4.5xl lg:text-5.5xl font-semibold">Top Creators</h2>
           <p className="lg:text-1.8xl mt-1">
             Check out top ranking NFT artists on the NFT Marketplace.
           </p>
-        </div>
+        </motion.div>
       </header>
       <section>
         <div className="grid grid-cols-5 md:flex justify-between items-center gap-6 wrapper content-wrapper pt-4 lg:pt-2 pb-0">
