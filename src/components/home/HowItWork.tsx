@@ -1,8 +1,9 @@
+import SectionAnimation from '../SectionAnimation';
 import HowToCard from './HowToCard';
 
 const HowItWork = () => {
   return (
-    <section className="content-wrapper wrapper">
+    <SectionAnimation>
       <div>
         <h2 className="title">How it works</h2>
         <p className="sub-title">Find out how to get started</p>
@@ -12,7 +13,7 @@ const HowItWork = () => {
         <HowToCard />
         <HowToCard />
       </div>
-    </section>
+    </SectionAnimation>
   );
 };
 

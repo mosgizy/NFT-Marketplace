@@ -1,5 +1,7 @@
 import Carousel from 'react-multi-carousel';
 import TrendingCard from './TrendingCard';
+import SectionAnimation from '../SectionAnimation';
+import { motion } from 'motion/react';
 
 const responsive = {
   superLargeDesktop: {
@@ -25,14 +27,13 @@ const responsive = {
 
 const Trending = () => {
   return (
-    <section className="content-wrapper wrapper">
+    <SectionAnimation>
       <div>
         <h2 className="title">Trending Collection</h2>
         <p className="sub-title">Checkout our weekly updated trending collection.</p>
       </div>
       <div className="mt-10">
         <Carousel
-          // swipeable={false}
           partialVisible={true}
           arrows={true}
           removeArrowOnDeviceType={['mobile']}
@@ -40,8 +41,7 @@ const Trending = () => {
           showDots={false}
           itemClass="carousel-item"
           containerClass="carousel-container"
-          ssr={true} // means to render carousel on server-side.
-          // infinite={true}
+          ssr={true}
           autoPlaySpeed={1000}
           responsive={responsive}
         >
@@ -51,7 +51,7 @@ const Trending = () => {
           <TrendingCard />
         </Carousel>
       </div>
-    </section>
+    </SectionAnimation>
   );
 };
 

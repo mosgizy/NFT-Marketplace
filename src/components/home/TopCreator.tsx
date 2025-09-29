@@ -1,9 +1,12 @@
+'use client';
+
 import Image from 'next/image';
 import Creator from './Creator';
+import SectionAnimation from '../SectionAnimation';
 
 const TopCreator = () => {
   return (
-    <section className="content-wrapper wrapper">
+    <SectionAnimation>
       <div className="flex justify-between items-end">
         <div>
           <h2 className="title">Top creators</h2>
@@ -27,7 +30,7 @@ const TopCreator = () => {
         <Image src={'/icons/rocket-sec.png'} alt="rocket" width={20} height={20} />
         <span>Get Started</span>
       </button>
-    </section>
+    </SectionAnimation>
   );
 };
 

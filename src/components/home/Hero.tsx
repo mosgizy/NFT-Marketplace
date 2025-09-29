@@ -1,10 +1,15 @@
 import Image from 'next/image';
 import NFTCard from '../NFTCard';
+import { motion } from 'motion/react';
 
 const Hero = () => {
   return (
-    <header className="wrapper content-wrapper md:grid md:grid-cols-2 md:gap-10 item-start">
-      <div>
+    <header className="wrapper content-wrapper md:grid md:grid-cols-2 item-start">
+      <motion.div
+        initial={{ transform: 'translateX(-110%)' }}
+        animate={{ transform: 'translateX(0px)' }}
+        transition={{ type: 'spring' }}
+      >
         <h1 className="font-semibold text-2.5xl capitalize md:text-4.5xl lg:text-[67px] lg:leading-tight">
           Discover digital art & Collect NFTs
         </h1>
@@ -33,8 +38,8 @@ const Hero = () => {
             <span>Artists</span>
           </div>
         </div>
-      </div>
-      <div className="hidden md:block mx-auto">
+      </motion.div>
+      <div className="hidden md:flex justify-end">
         <NFTCard />
       </div>
     </header>

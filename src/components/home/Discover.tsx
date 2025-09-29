@@ -1,9 +1,10 @@
 import Image from 'next/image';
 import DiscoverCard from './DiscoverCard';
+import SectionAnimation from '../SectionAnimation';
 
 const Discover = () => {
   return (
-    <section className="content-wrapper wrapper">
+    <SectionAnimation>
       <div className="flex justify-between items-end">
         <div>
           <h2 className="title">Discover More NFTs</h2>
@@ -23,7 +24,7 @@ const Discover = () => {
         <Image src={'/icons/eye.png'} alt="rocket" width={20} height={20} />
         <span>See All</span>
       </button>
-    </section>
+    </SectionAnimation>
   );
 };
 
